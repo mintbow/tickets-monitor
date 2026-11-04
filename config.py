@@ -37,7 +37,7 @@ ALERT_COOLDOWN_HOURS = 12      # не слать одно и то же чаще,
 PRICE_BUCKET_SIZE = 500        # шаг "ценового бакета" для дедупликации (руб.)
 
 # --- Прочее ----------------------------------------------------------------
-CHECK_INTERVAL_SECONDS = 1800  # интервал между полными прогонами (30 минут)
+CHECK_INTERVAL_SECONDS = 3600  # интервал между полными прогонами (30 минут)
 REQUEST_DELAY_SECONDS = 0.3    # пауза между запросами к API (вежливость)
 DB_PATH = os.path.join(os.path.dirname(__file__), "data", "prices.db")
 AVIASALES_BASE_URL = "https://www.aviasales.ru"
